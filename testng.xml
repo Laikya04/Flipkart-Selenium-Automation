@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Flipkart Automation Suite" parallel="tests" thread-count="1">
+
+    <test name="Cucumber Tests">
+        <classes>
+            <!-- Run ONLY the Cucumber Test Runner -->
+            <class name="runners.TestRunner"/>
+        </classes>
+    </test>
+
+</suite>
